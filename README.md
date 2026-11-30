@@ -64,3 +64,5 @@
 The face detection model family includes three models based on the SCRFD and YuNet architectures, trained by Metrika Labs on 160K images from the Google Open Images dataset with our own carefully prepared annotations. The models combine high speed and accuracy, making them suitable for real-time applications, including mobile and edge devices. Available in ONNX (OpenCV), TFLite, and libfacedetection (C++) formats.
 
 Models are released under the Apache 2.0 license.
+
+contact@metrika.cc
