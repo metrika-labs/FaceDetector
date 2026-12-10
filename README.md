@@ -4,7 +4,7 @@
 <div align="center">
   <img src="media/banner.webp" width="100%" alt="Face Detector">
   <br>
-  <a href="https://huggingface.co/collections/metrika-labs/face-detector"><img src="https://img.shields.io/badge/🤗_Hugging_Face-Face_Detector-FFD21E" alt="Hugging Face"></a>
+  <a href="https://huggingface.co/collections/metrika-labs/face-detector"><img src="https://img.shields.io/badge/🤗_Hugging_Face-FaceDetector-FFD21E" alt="Hugging Face"></a>
   <a href="https://github.com/metrika-labs/FaceDetector"><img src="https://img.shields.io/badge/GitHub-FaceDetector-181717?logo=github" alt="GitHub"></a>
 </div>
 
